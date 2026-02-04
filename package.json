@@ -1,0 +1,23 @@
+{
+  "name": "dust3r4Mac",
+  "description": "DUSt3R for Apple Silicon Macs",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^28.3.3"
+  },
+  "build": {
+   "extraResources": [
+    {
+      "from": "dust3r",
+      "to": "dust3r"
+    }
+  ]
+  }
+}
